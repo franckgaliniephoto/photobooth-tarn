@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https://static.wixstatic.com data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta name="google-site-verification" content="cqg7OQSbF7CRSikiptkAIQMX6aG6ECkMCgaswsnIfD8" />
 
   <title>Location Photobooth Tarn & Borne à Selfie (81) dès 200 € – Albi, Castres</title>
@@ -307,7 +309,7 @@
         "name": "Réserver la borne à selfie",
         "target": {
           "@type": "EntryPoint",
-          "urlTemplate": "https://franckgaliniephoto.github.io/borneaselfie/",
+          "urlTemplate": "https://www.franckgphotographie.fr/reserver-photobooth",
           "actionPlatform": [
             "https://schema.org/DesktopWebPlatform",
             "https://schema.org/MobileWebPlatform"
@@ -1633,7 +1635,7 @@
           <h3>Réservez votre photobooth en ligne, à Albi et dans tout le Tarn</h3>
           <p>Date, ville, formule : faites votre demande de réservation en quelques clics
           sur notre espace dédié. Nous vous répondons sous 24 h avec un devis gratuit.</p>
-          <a class="btn btn--brand" href="https://franckgaliniephoto.github.io/borneaselfie/">Faire ma demande de réservation →</a>
+          <a class="btn btn--brand" href="https://www.franckgphotographie.fr/reserver-photobooth">Faire ma demande de réservation →</a>
           <span class="micro">Vous allez être redirigé vers notre espace de réservation en ligne.</span>
         </div>
 
@@ -1697,31 +1699,6 @@
   </footer>
 
   <a class="float-cta btn btn--brand" href="#contact" aria-label="Demander un devis gratuit">Devis gratuit</a>
-
-  <script>
-    document.documentElement.classList.add('js');
-
-    // Année dynamique du footer
-    document.getElementById('y').textContent = new Date().getFullYear();
-
-    // Apparition douce des blocs au scroll (désactivée si reduced motion)
-    (function () {
-      var els = document.querySelectorAll('.reveal');
-      if (!('IntersectionObserver' in window) ||
-          window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        els.forEach(function (el) { el.classList.add('in'); });
-        return;
-      }
-      var io = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('in');
-            io.unobserve(entry.target);
-          }
-        });
-      }, { threshold: .12 });
-      els.forEach(function (el) { io.observe(el); });
-    })();
-  </script>
+  <script src="/assets/site.js"></script>
 </body>
 </html>

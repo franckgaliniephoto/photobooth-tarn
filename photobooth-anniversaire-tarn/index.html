@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https://static.wixstatic.com data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
 
   <title>Photobooth Anniversaire Tarn (81) : Borne à Selfie dès 200 € – 18, 30, 40, 50 ans</title>
   <meta name="description" content="Location de photobooth pour un anniversaire dans le Tarn : 18, 30, 40, 50, 60 ans. Photos souvenirs imprimées, GIF, accessoires. Dès 200 €, devis sous 24 h." />
@@ -494,7 +496,7 @@
           <div class="ico" aria-hidden="true">📅</div>
           <h3>Réservez votre borne à selfie en ligne</h3>
           <p>Date, lieu, formule : faites votre demande de réservation en quelques clics sur notre espace dédié. Réponse sous 24 h avec un devis gratuit.</p>
-          <a class="btn btn--brand" href="https://franckgaliniephoto.github.io/borneaselfie/">Faire ma demande de réservation →</a>
+          <a class="btn btn--brand" href="https://www.franckgphotographie.fr/reserver-photobooth">Faire ma demande de réservation →</a>
         </div>
 
         <div class="callout">
@@ -582,24 +584,6 @@
   </footer>
 
   <a class="float-cta btn btn--brand" href="#contact" aria-label="Demander un devis gratuit">Devis gratuit</a>
-
-  <script>
-    document.documentElement.classList.add('js');
-    document.getElementById('y').textContent = new Date().getFullYear();
-    (function () {
-      var els = document.querySelectorAll('.reveal');
-      if (!('IntersectionObserver' in window) ||
-          window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        els.forEach(function (el) { el.classList.add('in'); });
-        return;
-      }
-      var io = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) { entry.target.classList.add('in'); io.unobserve(entry.target); }
-        });
-      }, { threshold: .12 });
-      els.forEach(function (el) { io.observe(el); });
-    })();
-  </script>
+  <script src="/assets/site.js"></script>
 </body>
 </html>

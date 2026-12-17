@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https://static.wixstatic.com data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
 
   <title>Politique de confidentialité – Photobooth Tarn | La Borne à Selfie</title>
   <meta name="description" content="Politique de confidentialité de photoboothtarn.fr : données collectées, durée de conservation, absence de cookies de suivi, droits RGPD et droit à l'image." />
@@ -183,7 +185,7 @@
           journaux de connexion&nbsp;:
         </p>
         <ul class="checklist">
-          <li><strong>GitHub, Inc.</strong> (États-Unis) — hébergement du site et de l'espace de réservation.</li>
+          <li><strong>GitHub, Inc.</strong> (États-Unis) — hébergement du site.</li>
           <li><strong>Wix.com Ltd</strong> — hébergement des photographies affichées sur le site.</li>
         </ul>
         <p style="margin-top:18px">
@@ -309,9 +311,6 @@
       </div>
     </div>
   </footer>
-
-  <script>
-    document.getElementById('y').textContent = new Date().getFullYear();
-  </script>
+  <script src="/assets/site.js"></script>
 </body>
 </html>
