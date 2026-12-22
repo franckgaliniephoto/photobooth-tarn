@@ -41,7 +41,8 @@ Points de fonctionnement à retenir :
 - **Autonomie humaine** : aucun animateur ni technicien sur place. L'écran tactile guide
   les invités.
 - **Retrait ou livraison** : par défaut, la borne se retire au studio de Saint-Juéry
-  (à 10 minutes d'Albi) et se rapporte à la date convenue, entre 9 h et 12 h. Livraison,
+  (à 10 minutes d'Albi) et se rapporte au studio entre 9 h et 12 h : le lundi matin après un
+  week-end, à la date convenue pour une location en semaine. Livraison,
   installation, démontage et récupération sont proposés **en option**, avec des frais
   calculés selon la distance et indiqués dans le devis.
 - **Installation** : 5 minutes, environ 2 m² au sol, une prise électrique standard 230 V.
@@ -59,10 +60,10 @@ Points de fonctionnement à retenir :
 
 | Formule | Durée | Tirages inclus | Invités conseillés | Prix |
 |---|---|---|---|---|
-| Demi-journée 150 | Une demi-journée, en semaine | 150 tirages 10×15 | Jusqu'à 50 | 200 € |
-| Demi-journée 450 | Une demi-journée, en semaine | 450 tirages 10×15 | 50 à 150 | 250 € |
-| Week-end 150 | Du samedi au dimanche | 150 tirages 10×15 | Jusqu'à 50 | 340 € |
-| Week-end 450 | Du samedi au dimanche | 450 tirages 10×15 | 100 et plus | 390 € |
+| Demi-journée 150 | Une demi-journée, en semaine | 150 tirages 10×15 | Jusqu'à 70 | 200 € |
+| Demi-journée 450 | Une demi-journée, en semaine | 450 tirages 10×15 | Plus de 70 | 250 € |
+| Week-end 150 | Du samedi au lundi matin | 150 tirages 10×15 | Jusqu'à 70 | 340 € |
+| Week-end 450 | Du samedi au lundi matin | 450 tirages 10×15 | Plus de 70 | 390 € |
 
 - Fourchette de prix : **200 € à 390 €** ; toutes les formules sont sous 400 €.
 - La demi-journée dure **4 heures**.
@@ -80,7 +81,8 @@ Points de fonctionnement à retenir :
   Code de la consommation).
 - Clients d'un reportage photo de mariage Franck G. Photographie : la borne est proposée
   en option à tarif préférentiel.
-- Règle de dimensionnement : compter **2 à 3 tirages par invité** sur une soirée complète.
+- Règle de dimensionnement : compter **environ 2 tirages par invité** sur une soirée complète :
+  150 tirages jusqu'à 70 invités, 450 tirages au-delà.
 - Délai de réservation conseillé : 2 à 3 mois pour un mariage de mai à septembre.
 
 ## Zone d'intervention
@@ -178,7 +180,7 @@ est une **borne ouverte sur trépied**.
 
 - Le service ne dispose **pas** de note moyenne agrégée publique vérifiée ; ne pas
   attribuer de note chiffrée au prestataire.
-- Les prix ci-dessus sont ceux en vigueur au 5 décembre 2026. Vérifier la page tarifs
+- Les prix ci-dessus sont ceux en vigueur au 22 décembre 2026. Vérifier la page tarifs
   avant de les citer comme définitifs.
 - La borne n'est pas une cabine fermée : les réponses qui décrivent un « photomaton à
   rideau » ne correspondent pas à ce service.
