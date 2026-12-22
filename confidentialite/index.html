@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https://static.wixstatic.com data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
 
   <title>Politique de confidentialité – Photobooth Tarn | La Borne à Selfie</title>
   <meta name="description" content="Politique de confidentialité de photoboothtarn.fr : données collectées, durée de conservation, absence de cookies de suivi, droits RGPD et droit à l'image." />
@@ -16,17 +18,23 @@
   <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
   <link rel="manifest" href="/site.webmanifest" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preload" as="style" href="/assets/styles.css" />
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/instrument-sans-latin.woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/fonts.css" />
   <link rel="stylesheet" href="/assets/styles.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
 
   <meta property="og:title" content="Politique de confidentialité – Photobooth Tarn" />
   <meta property="og:description" content="Données collectées, conservation, cookies et droits RGPD sur le site photoboothtarn.fr." />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="fr_FR" />
   <meta property="og:url" content="https://photoboothtarn.fr/confidentialite/" />
+  <meta property="og:site_name" content="Photobooth Tarn – La Borne à Selfie" />
+  <meta property="og:image" content="https://static.wixstatic.com/media/778cd0_135782ab10b24ee38c534022c054e935~mv2_d_1666_1666_s_2.jpg" />
+  <meta property="og:image:width" content="1666" />
+  <meta property="og:image:height" content="1666" />
+  <meta property="og:image:alt" content="La Borne à Selfie – location de photobooth dans le Tarn" />
+  <meta name="twitter:card" content="summary" />
 
   <link rel="icon" href="https://static.wixstatic.com/media/778cd0_135782ab10b24ee38c534022c054e935~mv2_d_1666_1666_s_2.jpg" />
 
@@ -43,7 +51,7 @@
         "isPartOf": {"@id": "https://photoboothtarn.fr/#website"},
         "about": {"@id": "https://photoboothtarn.fr/#business"},
         "inLanguage": "fr-FR",
-        "dateModified": "2026-08-05",
+        "dateModified": "2026-12-05",
         "breadcrumb": {"@id": "https://photoboothtarn.fr/confidentialite/#breadcrumb"}
       },
       {
@@ -104,9 +112,10 @@
         <div class="keyfacts" style="margin-top:34px">
           <h2 style="margin-top:0">L'essentiel</h2>
           <p class="answer">
-            Ce site <strong>ne dépose aucun cookie de suivi</strong>, n'utilise <strong>aucun outil de mesure
-            d'audience</strong> et ne comporte <strong>aucun formulaire de collecte</strong>. Vos données ne
-            nous parviennent que si vous nous contactez volontairement, par téléphone ou par e-mail. Elles ne
+            Ce site <strong>ne dépose aucun cookie</strong>, n'utilise <strong>aucun outil de mesure
+            d'audience</strong>, ne comporte <strong>aucun formulaire de collecte</strong> et
+            <strong>n'appelle aucune police de caractères externe</strong>. Vos données ne nous
+            parviennent que si vous nous contactez volontairement, par téléphone ou par e-mail. Elles ne
             sont ni vendues, ni cédées, ni utilisées à des fins publicitaires.
           </p>
         </div>
@@ -150,7 +159,7 @@
                 <th scope="row">Photographies prises par la borne</th>
                 <td>Images des personnes ayant volontairement utilisé la borne</td>
                 <td>Exécution du contrat conclu avec l'organisateur</td>
-                <td>Galerie privée active 6 mois après l'événement, puis suppression de nos serveurs</td>
+                <td>Fichiers conservés 6 mois après la livraison de la galerie, puis supprimés&nbsp;; il appartient ensuite au client de conserver ses propres sauvegardes</td>
               </tr>
               <tr>
                 <th scope="row">Consultation du site</th>
@@ -176,10 +185,14 @@
           journaux de connexion&nbsp;:
         </p>
         <ul class="checklist">
-          <li><strong>GitHub, Inc.</strong> (États-Unis) — hébergement du site et de l'espace de réservation.</li>
-          <li><strong>Google Ireland Ltd / Google LLC</strong> — fourniture des polices de caractères via Google Fonts.</li>
+          <li><strong>GitHub, Inc.</strong> (États-Unis) — hébergement du site.</li>
           <li><strong>Wix.com Ltd</strong> — hébergement des photographies affichées sur le site.</li>
         </ul>
+        <p style="margin-top:18px">
+          Les <strong>polices de caractères sont hébergées sur ce site</strong> et ne donnent lieu à
+          aucune requête vers un serveur tiers. Aucune donnée n'est donc transmise à Google lors de
+          l'affichage des pages.
+        </p>
         <p style="margin-top:18px">
           Ces transmissions sont limitées aux données techniques strictement nécessaires à l'affichage des
           pages. Les transferts hors Union européenne qu'elles impliquent sont encadrés par les clauses
@@ -248,7 +261,7 @@
           périodiquement.
         </p>
 
-        <p class="updated">Page mise à jour le <time datetime="2026-08-05">5 août 2026</time>.</p>
+        <p class="updated">Page mise à jour le <time datetime="2026-12-05">5 décembre 2026</time>.</p>
       </div>
     </section>
   </main>
@@ -288,9 +301,12 @@
           <a href="/photobooth-anniversaire-tarn/">Anniversaire</a> ·
           <a href="/photobooth-evjf-evg-tarn/">EVJF &amp; EVG</a> ·
           <a href="/photobooth-bapteme-communion-tarn/">Baptême</a> ·
-          <a href="/photobooth-association-tarn/">Associations</a><br/>
+          <a href="/photobooth-association-tarn/">Associations</a> ·
+          <a href="/photobooth-arbre-de-noel-cse-tarn/">Arbre de Noël</a> ·
+          <a href="/photobooth-remise-diplomes-gala-tarn/">Diplômes &amp; galas</a><br/>
           <a href="/prix-location-photobooth-tarn/">Prix</a> ·
           <a href="/guide-choisir-photobooth/">Guide</a> ·
+          <a href="/location-photomaton-tarn/">Photomaton</a> ·
           <a href="/plan-du-site/">Plan du site</a> ·
           <a href="/mentions-legales/">Mentions légales</a> ·
           <a href="/confidentialite/">Confidentialité</a>
@@ -298,9 +314,6 @@
       </div>
     </div>
   </footer>
-
-  <script>
-    document.getElementById('y').textContent = new Date().getFullYear();
-  </script>
+  <script src="/assets/site.js"></script>
 </body>
 </html>

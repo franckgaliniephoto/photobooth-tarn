@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https://static.wixstatic.com data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
 
   <title>Mentions légales – Photobooth Tarn | La Borne à Selfie</title>
   <meta name="description" content="Mentions légales du site photoboothtarn.fr : éditeur Franck G. Photographie, SIRET, TVA, hébergeur, propriété intellectuelle et médiation de la consommation." />
@@ -16,17 +18,23 @@
   <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
   <link rel="manifest" href="/site.webmanifest" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preload" as="style" href="/assets/styles.css" />
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/instrument-sans-latin.woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/fonts.css" />
   <link rel="stylesheet" href="/assets/styles.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
 
   <meta property="og:title" content="Mentions légales – Photobooth Tarn" />
   <meta property="og:description" content="Mentions légales du site photoboothtarn.fr, édité par Franck G. Photographie à Saint-Juéry (81)." />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="fr_FR" />
   <meta property="og:url" content="https://photoboothtarn.fr/mentions-legales/" />
+  <meta property="og:site_name" content="Photobooth Tarn – La Borne à Selfie" />
+  <meta property="og:image" content="https://static.wixstatic.com/media/778cd0_135782ab10b24ee38c534022c054e935~mv2_d_1666_1666_s_2.jpg" />
+  <meta property="og:image:width" content="1666" />
+  <meta property="og:image:height" content="1666" />
+  <meta property="og:image:alt" content="La Borne à Selfie – location de photobooth dans le Tarn" />
+  <meta name="twitter:card" content="summary" />
 
   <link rel="icon" href="https://static.wixstatic.com/media/778cd0_135782ab10b24ee38c534022c054e935~mv2_d_1666_1666_s_2.jpg" />
 
@@ -43,7 +51,7 @@
         "isPartOf": {"@id": "https://photoboothtarn.fr/#website"},
         "about": {"@id": "https://photoboothtarn.fr/#business"},
         "inLanguage": "fr-FR",
-        "dateModified": "2026-08-05",
+        "dateModified": "2026-12-05",
         "breadcrumb": {"@id": "https://photoboothtarn.fr/mentions-legales/#breadcrumb"}
       },
       {
@@ -132,8 +140,9 @@
           <a href="https://github.com" rel="nofollow noopener">github.com</a>
         </p>
         <p>
-          L'espace de réservation en ligne accessible depuis ce site est également hébergé par GitHub, Inc.
-          sur le domaine <code>franckgaliniephoto.github.io</code>.
+          L'espace de réservation en ligne accessible depuis ce site se trouve sur le site
+          <a href="https://www.franckgphotographie.fr/reserver-photobooth" rel="noopener">www.franckgphotographie.fr</a>,
+          également édité par Franck G. Photographie.
         </p>
 
         <h2 style="margin-top:44px">Propriété intellectuelle</h2>
@@ -161,22 +170,27 @@
           Photographies&nbsp;: Franck G. Photographie.<br/>
           Conception et développement du site&nbsp;: Franck G. Photographie.<br/>
           Polices de caractères&nbsp;: <em>Bricolage Grotesque</em> et <em>Instrument Sans</em>, distribuées
-          sous licence SIL Open Font License via Google Fonts.
+          sous licence SIL Open Font License 1.1 et hébergées sur ce site.
         </p>
 
         <h2 style="margin-top:44px">Prestations, devis et réservation</h2>
         <p>
-          Les tarifs affichés sur ce site sont exprimés <strong>en euros toutes taxes comprises</strong> et
-          s'entendent hors frais de déplacement, ces derniers étant calculés selon la distance depuis
-          Saint-Juéry (81160) et chiffrés dans le devis. Les prix indiqués sont ceux de la saison en cours
-          et sont susceptibles d'évoluer&nbsp;; seul le devis accepté fait foi.
+          Les tarifs affichés sur ce site sont exprimés en euros&nbsp;: <strong>TVA non applicable,
+          article 293 B du Code général des impôts</strong>. Ils s'entendent hors frais de déplacement,
+          calculés selon la distance depuis Saint-Juéry (81160) et chiffrés dans le devis. Le prix applicable
+          est celui en vigueur à la date de la commande&nbsp;; les devis sont valables 30 jours.
         </p>
         <p>
-          Toute réservation est confirmée par la signature d'un devis, le versement d'un acompte et le dépôt
-          d'une caution. Conformément à l'article L.221-28 12° du code de la consommation, le droit de
-          rétractation de quatorze jours ne s'applique pas aux prestations de services de loisirs fournies à
-          une date ou à une période déterminée&nbsp;: une prestation réservée pour une date d'événement
-          précise n'ouvre donc pas droit à rétractation.
+          La réservation d'une date n'est ferme qu'à réception du contrat signé et de l'acompte. Pour la
+          location de la borne à selfie, le solde est réglé au plus tard le jour de la remise de la borne,
+          avec le dépôt d'une caution fixée au contrat. Le détail figure dans les conditions générales de
+          vente remises avec chaque devis.
+        </p>
+        <p>
+          Lorsque le contrat est conclu à distance ou hors établissement, le client consommateur dispose
+          d'un <strong>délai de rétractation de 14 jours</strong> à compter de la signature, conformément aux
+          articles L.221-18 et suivants du Code de la consommation. S'il demande que la prestation commence
+          avant la fin de ce délai, il reste redevable de la part déjà exécutée.
         </p>
 
         <h2 style="margin-top:44px">Médiation de la consommation</h2>
@@ -186,15 +200,11 @@
           d'un litige l'opposant à un professionnel, après avoir tenté au préalable de résoudre le litige
           directement auprès de celui-ci par une réclamation écrite.
         </p>
-        <p style="background:#fff4e5; border-left:4px solid #c58a3c; padding:14px 18px; border-radius:8px">
-          <strong>⚠️ Section à compléter avant mise en ligne&nbsp;:</strong> indiquer ici le nom, l'adresse
-          postale et l'adresse du site du médiateur de la consommation auprès duquel Franck G. Photographie
-          a adhéré. Cette mention est obligatoire pour tout professionnel s'adressant à des consommateurs.
-        </p>
         <p>
-          La plateforme européenne de règlement en ligne des litiges reste par ailleurs accessible à
-          l'adresse suivante&nbsp;:
-          <a href="https://ec.europa.eu/consumers/odr" rel="nofollow noopener">ec.europa.eu/consumers/odr</a>.
+          <strong>M. Dominique Coulon</strong>, médiateur de la consommation<br/>
+          Adresse postale pour l'envoi des dossiers&nbsp;: 37 rue des Chênes, 25480 Miserey-Salines<br/>
+          Site internet pour les demandes de médiation&nbsp;:
+          <a href="https://www.cc-mediateurconso-bfc.fr/" rel="noopener">www.cc-mediateurconso-bfc.fr</a>
         </p>
 
         <h2 style="margin-top:44px">Données personnelles et cookies</h2>
@@ -218,7 +228,7 @@
           résolution amiable, les tribunaux français seront seuls compétents.
         </p>
 
-        <p class="updated">Page mise à jour le <time datetime="2026-08-05">5 août 2026</time>.</p>
+        <p class="updated">Page mise à jour le <time datetime="2026-12-05">5 décembre 2026</time>.</p>
       </div>
     </section>
   </main>
@@ -258,9 +268,12 @@
           <a href="/photobooth-anniversaire-tarn/">Anniversaire</a> ·
           <a href="/photobooth-evjf-evg-tarn/">EVJF &amp; EVG</a> ·
           <a href="/photobooth-bapteme-communion-tarn/">Baptême</a> ·
-          <a href="/photobooth-association-tarn/">Associations</a><br/>
+          <a href="/photobooth-association-tarn/">Associations</a> ·
+          <a href="/photobooth-arbre-de-noel-cse-tarn/">Arbre de Noël</a> ·
+          <a href="/photobooth-remise-diplomes-gala-tarn/">Diplômes &amp; galas</a><br/>
           <a href="/prix-location-photobooth-tarn/">Prix</a> ·
           <a href="/guide-choisir-photobooth/">Guide</a> ·
+          <a href="/location-photomaton-tarn/">Photomaton</a> ·
           <a href="/plan-du-site/">Plan du site</a> ·
           <a href="/mentions-legales/">Mentions légales</a> ·
           <a href="/confidentialite/">Confidentialité</a>
@@ -268,9 +281,6 @@
       </div>
     </div>
   </footer>
-
-  <script>
-    document.getElementById('y').textContent = new Date().getFullYear();
-  </script>
+  <script src="/assets/site.js"></script>
 </body>
 </html>
